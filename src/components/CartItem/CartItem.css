@@ -1,0 +1,143 @@
+.cart-item {
+  display: grid;
+  grid-template-columns: 150px 1fr auto;
+  gap: 2rem;
+  padding: 1.5rem;
+  border: 1px solid #ecf0f1;
+  border-radius: 8px;
+  align-items: center;
+  transition: box-shadow 0.3s;
+}
+
+.cart-item:hover {
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.cart-item-image-link {
+  text-decoration: none;
+}
+
+.cart-item-image {
+  width: 100%;
+  height: 150px;
+  object-fit: cover;
+  border-radius: 4px;
+}
+
+.cart-item-info {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.cart-item-name-link {
+  text-decoration: none;
+  color: inherit;
+}
+
+.cart-item-name {
+  font-size: 1.25rem;
+  color: #2c3e50;
+  margin: 0;
+}
+
+.cart-item-name:hover {
+  color: #3498db;
+}
+
+.cart-item-category {
+  color: #7f8c8d;
+  font-size: 0.875rem;
+  text-transform: capitalize;
+  margin: 0;
+}
+
+.cart-item-price {
+  font-size: 1.25rem;
+  font-weight: bold;
+  color: #27ae60;
+  margin: 0;
+}
+
+.cart-item-controls {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  align-items: flex-end;
+  min-width: 200px;
+}
+
+.cart-item-quantity-controls {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.cart-item-quantity-button {
+  width: 35px;
+  height: 35px;
+  border: 2px solid #3498db;
+  background-color: white;
+  color: #3498db;
+  font-size: 1.25rem;
+  font-weight: bold;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+.cart-item-quantity-button:hover:not(:disabled) {
+  background-color: #3498db;
+  color: white;
+}
+
+.cart-item-quantity-button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.cart-item-quantity {
+  font-size: 1.25rem;
+  font-weight: bold;
+  min-width: 40px;
+  text-align: center;
+}
+
+.cart-item-subtotal {
+  font-size: 1.1rem;
+  font-weight: bold;
+  color: #2c3e50;
+  margin: 0;
+}
+
+.cart-item-remove-button {
+  padding: 0.5rem 1rem;
+  background-color: #e74c3c;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: background-color 0.3s;
+}
+
+.cart-item-remove-button:hover {
+  background-color: #c0392b;
+}
+
+@media (max-width: 768px) {
+  .cart-item {
+    grid-template-columns: 1fr;
+    gap: 1rem;
+  }
+
+  .cart-item-image {
+    width: 100%;
+    max-width: 200px;
+    margin: 0 auto;
+  }
+
+  .cart-item-controls {
+    align-items: stretch;
+  }
+}
